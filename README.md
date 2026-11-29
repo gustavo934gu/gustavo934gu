@@ -37,6 +37,7 @@ Desenvolvedor autodidata apaixonado pela arquitetura de software e pela filosofi
 
 ---
 
+<!--
 ### 📊 Estatísticas e Atividade
 
 <div align="center">
@@ -46,6 +47,9 @@ Desenvolvedor autodidata apaixonado pela arquitetura de software e pela filosofi
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gustavo934gu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+
+---
+-->
 
 ---
 
