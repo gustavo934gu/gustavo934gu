@@ -40,8 +40,7 @@ Desenvolvedor autodidata apaixonado pela arquitetura de software e pela filosofi
 ### 📊 Estatísticas e Atividade
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gustavo934gu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&cache_seconds=1800" height="180" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavo934gu&layout=compact&theme=tokyonight&langs_count=8&custom_title=Linguagens+mais+usadas&cache_seconds=1800" height="180" alt="Linguagens mais usadas" />
+  <img src="./github-metrics.svg" alt="Métricas do GitHub" />
 </div>
 
 <div align="center">
